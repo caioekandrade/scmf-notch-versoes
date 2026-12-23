@@ -1,0 +1,10 @@
+{
+  "version": "1.1.0",
+  "pub_date": "2026-12-23T19:06:18.752Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMzhWSGxKdjBGTm0zdWZiZDV2SlhCV0J6ejdYcE04VE11dDluY0VrKzJBZkt4MW5uSnBmS1IzdXorUkR4bUNJRkxzYjIrQjg5UVBsZ05mbml1R0puMk9adjZKR2k4NUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDUyNzY5CWZpbGU6U0NNRiBOb3RjaF8xLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjAKNExISFFuSXVBR1dHcjVDcTVnaTk0RFRRRVNqeTlSeGpCK09mWURCWmozRmxRZURMTWoyZllqampVU3JlVGtFOThiYkFXdjBjWnIwRTUzaDdvZzNqQ1E9PQo=",
+      "url": "https://github.com/caioekandrade/scmf-notch-versoes/releases/download/v1.1.0/SCMF-Notch-windows.exe"
+    }
+  }
+}
