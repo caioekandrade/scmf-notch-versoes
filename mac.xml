@@ -11,13 +11,13 @@
       <enclosure url="https://github.com/caioekandrade/scmf-notch-versoes/releases/download/v1.1.0/SCMF-Notch-mac.dmg" length="4550054" type="application/octet-stream" sparkle:edSignature="LtZrED6aR/i3Uv9EkQPzllOez6aUAWYoXqCDnii9uQUOpvVkJ2Zg5rieqY22a74N45OKmfEKNkJiPRoJy6/CBw=="/>
     </item>
     <item>
-      <title>1.3.0</title>
-      <pubDate>Thu, 24 Dec 2026 11:32:21 GMT</pubDate>
+      <title>1.4.0</title>
+      <pubDate>Thu, 24 Dec 2026 12:42:33 GMT</pubDate>
       <sparkle:channel>piloto</sparkle:channel>
-      <sparkle:version>1.3.0</sparkle:version>
-      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+      <sparkle:version>1.4.0</sparkle:version>
+      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/caioekandrade/scmf-notch-versoes/releases/download/v1.3.0/SCMF-Notch-mac.dmg" length="5948333" type="application/octet-stream" sparkle:edSignature="W4BJ5SKndklZDzBVX+v5TqIDp/MBf5/D8QgdLlEMGTvwn9FFJvRB5/vSJT2xHjosbEF1d6NrDo1w9lX3MCLlCw=="/>
+      <enclosure url="https://github.com/caioekandrade/scmf-notch-versoes/releases/download/v1.4.0/SCMF-Notch-mac.dmg" length="6177715" type="application/octet-stream" sparkle:edSignature="M9WkfDvOoJNslfvLDBT2ZuKo6Yy87AMDZ70RwTxH5jdxfLDB3Mh93A3rPz6ELCt4QZ5d09MMVFX01+bADYmFCg=="/>
     </item>
   </channel>
 </rss>
