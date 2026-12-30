@@ -1,10 +1,10 @@
 {
-  "version": "1.8.1",
-  "pub_date": "2026-12-30T13:50:11.437Z",
+  "version": "1.8.2",
+  "pub_date": "2026-12-30T14:14:52.070Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMzhWSGxKdjBGTnJpTFk4emZ1akwzUnYvbWdVRFRQOHhBQ2FEdjBvZ2s5ODNsTlI3VTVVVzROSlRkMTFMVmlmWTFlME80ekNYN0JKNjFsZVREMmo2NmZOeFNhdkhYYWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM4NjA2CWZpbGU6U0NNRiBOb3RjaF8xLjguMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS44LjEKWEpXRjFKalFJSVRQNXVrQlZwcEU3eFpCcXpnNklOQ2pqd3VRQWJvYW1hM2xQeDMydkpuSEpJa2lxMGZCZmtrS3RLYmZFbkVpcXVvUkw2Qi9PWmcwQ2c9PQo=",
-      "url": "https://github.com/caioekandrade/scmf-notch-versoes/releases/download/v1.8.1/SCMF-Notch-windows.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMzhWSGxKdjBGTmdQUVh1a0ozc0l1anVQRXpyVU9zcVdPOGtVM2tPVmludGpNSnQwNDRFd0VqdmZTK1NFRlBEdDRjdERMcnZhMkpuaHl4K3o0R3FtcGNFS09CQndEbkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQwMDg4CWZpbGU6U0NNRiBOb3RjaF8xLjguMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS44LjIKM3l2dE9ZUDNMMS9idisxTzA4cklvSHVTMDBZclFJK21aZ1JxK2I0UkdPQkk3ZEI0VTNNSXJRdnE4N09iTnZiVXdCc0k1azltQ2JTUTRaeTVob0JYQ1E9PQo=",
+      "url": "https://github.com/caioekandrade/scmf-notch-versoes/releases/download/v1.8.2/SCMF-Notch-windows.exe"
     }
   }
 }
